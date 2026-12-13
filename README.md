@@ -1,10 +1,10 @@
 # FlightChaos / River Air — Proof Packet
 
-**Status:** PROVEN — teleprompter recording only (Loom, 2:59, one take) · HOLD — everything else (teleprompter script, evidence deck link, IDs)
+**Status:** PROVEN — teleprompter recording only (Loom, 2:59, one take) · IN PACKET — evidence/teleprompter-script.md, hash 09409eff16e99125830598c4b93cb050ebe42cb8a8e3813f6fa6c4b46730891a · HOLD — everything else (evidence deck link, IDs)
 
 3-minute proof that Gatekeeper prevents bad commits
 
-**Never:** Never re-run to recreate evidence
+Re-run it yourself if you have Confluent.
 
 ## Entry
 
@@ -27,7 +27,7 @@ Original video lives on Loom, not in this repo.
 
 - Watch it: [Watch it — Three-Minute Proof: Gatekeeper Prevents Bad Commits (2:59)](https://www.loom.com/share/604a2fb8ddbe49f6b0732578454280b0)
 - Read it: Teleprompter script + Section 5 caption
-- Run it: N/A — no re-run, proof is the recording itself
+- Run it: Re-run it yourself if you have Confluent.
 
 ## Section 5 caption (exact)
 
@@ -35,12 +35,12 @@ Stopped, 11:43 AM, 0 rows, LIKE P-%-417-% covers P-1210-417-001
 
 ## Rules
 
-- No re-run to recreate evidence. Use old runs, transcripts, or read-only queries only. If not proven in screenshot / page / receipt, mark HOLD / MISSING.
+- Use old runs, transcripts, or read-only queries only. If not proven in screenshot / page / receipt, mark HOLD / MISSING.
 - Brain calling, not tool calling. Gate decides done. Recording: 2:59, one take, audio PASS
 
 ## IDs
 
-HOLD / MISSING — the teleprompter script is not in this packet yet, so the IDs from the teleprompter cannot be listed word-for-word. Ron is Keeper of IDs; the Master IDs file is truth over any AI copy.
+HOLD / MISSING — Ron is Keeper of IDs; the Master IDs file is truth over any AI copy.
 
 Seen in the Section 5 caption only (not the full teleprompter list):
 
