@@ -77,7 +77,7 @@ An agent you can prove. A gate you can try to crack. A trace you cannot hide.
 - Pipeline and cluster name
 - Evidence deck link, and IDs other than P-1210-417-001
 - Tests: none. No test command exists in this repo
-- index.html: still carries the earlier claim wording
+- index.html: aligned to README evidence level in 277c528
 
 ## Files
 
@@ -92,7 +92,7 @@ An agent you can prove. A gate you can try to crack. A trace you cannot hide.
 - evidence/images/proof-06.jpg — Sec 4C
 - evidence/images/proof-07.jpg — Sec 5
 - evidence/teleprompter-script.md
-- index.html — web page version of an earlier README; not updated with this README
+- index.html — web page version, aligned to README evidence level in 277c528
 - proof/teleprompter-run.log
 
 Sec 6 is text only, no image.
