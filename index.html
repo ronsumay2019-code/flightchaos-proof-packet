@@ -20,41 +20,41 @@ p,li{overflow-wrap:anywhere}
 <body>
 <main>
 <h1>FlightChaos / River Air — Proof Packet</h1>
-<p><strong>Status:</strong> PROVEN — teleprompter recording only (Loom, 2:59, one take) · IN PACKET — evidence/teleprompter-script.md, hash 09409eff16e99125830598c4b93cb050ebe42cb8a8e3813f6fa6c4b46730891a · HOLD — everything else (evidence deck link, IDs)</p>
-<p>3-minute proof that Gatekeeper prevents bad commits</p>
-<p>Re-run it yourself if you have Confluent.</p>
+<p><strong>Status:</strong> PROVEN — Loom recording exists (2:59), script file hash, proof-07 query result (0 rows), 7 images match their captions, evidence only · NOT PROVEN — that the gate blocked a write · HOLD — everything else: one take, word-for-word, audio, publish time zone, synthetic data and fictional carrier, pipeline and cluster name, evidence deck link, IDs other than P-1210-417-001, and tests (no test command exists in this repo)</p>
+<p>3-minute recorded walkthrough. The narration describes what the gate is meant to do. This packet contains no gate code, gate log, HOLD record, or blocked INSERT. The script says "the gate blocked it" (evidence/teleprompter-script.md line 51); this packet does not prove the gate blocked a write. evidence/images/proof-07.jpg shows one SELECT on passenger_recommendations, Stopped, 11:43 AM, 0 rows. That is true for that query only. An empty result fits a blocked write and also a write that was never tried.</p>
+<p>Evidence packet only: no pipeline code, setup, or data in this repo. It cannot be re-run from this repo.</p>
 <h2>Entry</h2>
-<p>FlightChaos / River Air — Confluent streaming disruption-recovery pipeline, synthetic airline data, fictional carrier, Confluent Cloud default.cluster_0</p>
+<p>FlightChaos / River Air — described in earlier versions of the README as a Confluent streaming disruption-recovery pipeline on Confluent Cloud default.cluster_0. HOLD: the images show SQL statements and one agent call, not a pipeline or the cluster name. Data: HOLD, unresolved. Earlier versions of the README said "synthetic airline data, fictional carrier"; evidence/teleprompter-script.md line 28 says "This is a real person". This packet does not settle which is right. Data shown: flight and passenger-ID records, with no passenger names or contacts in the packet.</p>
 <p>Proof only. Not pipeline code.</p>
 <h2>Placement</h2>
 <ul>
-<li>Video: <a href="https://www.loom.com/share/604a2fb8ddbe49f6b0732578454280b0" rel="noopener">Watch it — Three-Minute Proof: Gatekeeper Prevents Bad Commits (2:59)</a></li>
-<li>Duration: 2:59, one take, word-for-word</li>
-<li>Published: 2026-12-13 19:46</li>
-<li>Audio: PASS, voice heard</li>
+<li>Video: <a href="https://www.loom.com/share/604a2fb8ddbe49f6b0732578454280b0" rel="noopener">Watch it — Three-Minute Proof: Gatekeeper Prevents Bad Commits (2:59)</a> (the link text is the video title, not a proven result)</li>
+<li>Duration: 2:59. One take and word-for-word: HOLD, stated in this packet only</li>
+<li>Published: 2026-12-13 19:46, as logged in proof/teleprompter-run.log. HOLD: no time zone recorded</li>
+<li>Audio: logged as PASS in proof/teleprompter-run.log. HOLD: not independently checked</li>
 </ul>
 <h2>What's offline</h2>
 <p>Original video lives on Loom, not in this repo.</p>
-<h2>Watch it / Read it / Run it</h2>
+<h2>Watch it / Read it</h2>
 <ul>
-<li>Watch it: <a href="https://www.loom.com/share/604a2fb8ddbe49f6b0732578454280b0" rel="noopener">Watch it — Three-Minute Proof: Gatekeeper Prevents Bad Commits (2:59)</a></li>
-<li>Read it: <a href="evidence/teleprompter-script.md">Teleprompter script</a> + Section 5 caption</li>
-<li>Run it: Re-run it yourself if you have Confluent.</li>
+<li>Watch it: <a href="https://www.loom.com/share/604a2fb8ddbe49f6b0732578454280b0" rel="noopener">Watch it — Three-Minute Proof: Gatekeeper Prevents Bad Commits (2:59)</a> (video title, not a proven result)</li>
+<li>Read it: <a href="evidence/teleprompter-script.md">Teleprompter script</a> + Section 5 caption. Script SHA-256, from git cat-file blob HEAD:evidence/teleprompter-script.md | sha256sum (Git Bash): 09409eff16e99125830598c4b93cb050ebe42cb8a8e3813f6fa6c4b46730891a. A Windows checkout with CRLF line endings hashes to d883722a0ecef01954054540e4acec8cfee5b5b42e284aeb0350aab98edb0f15. Hash the committed blob, not the checked-out file. The hash is recorded in README.md and on this page, not in the run log. It identifies the script file; it does not prove the narration matches it.</li>
+<li>Run it: not possible from this repo. Evidence only, no pipeline code, setup, or data</li>
 </ul>
 <h2>Section 5 caption (exact)</h2>
 <p class="cap"><code>Stopped, 11:43 AM, 0 rows, LIKE P-%-417-% covers P-1210-417-001</code></p>
 <h2>Rules</h2>
 <ul>
 <li>Use old runs, transcripts, or read-only queries only. If not proven in screenshot / page / receipt, mark HOLD / MISSING.</li>
-<li>Brain calling, not tool calling. Gate decides done. Recording: 2:59, one take, audio PASS</li>
+<li>Brain calling, not tool calling. Gate decides done. (Design intent, not proven by this packet.)</li>
 </ul>
 <h2>IDs</h2>
 <p>HOLD / MISSING — Ron is Keeper of IDs; the Master IDs file is truth over any AI copy.</p>
-<p>Seen in the Section 5 caption only (not the full teleprompter list):</p>
+<p>The Master IDs file is not in this repo. The one passenger ID shown in this packet (script, deck sections 3 and 5, log, images):</p>
 <ul>
 <li>P-1210-417-001</li>
 </ul>
-<h2>Mantra</h2>
+<h2>Mantra (slogan, not a test result)</h2>
 <p>Prove it. Crack it. You cannot hide it.</p>
 <p>An agent you can prove. A gate you can try to crack. A trace you cannot hide.</p>
 <h2>Files</h2>
